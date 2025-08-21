@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?><sqlb_project><db path="northwind2000-simplified.sqlite" readonly="0" foreign_keys="1" case_sensitive_like="0" temp_store="0" wal_autocheckpoint="1000" synchronous="2"/><attached/><window><main_tabs open="structure browser pragmas query" current="3"/></window><tab_structure><column_width id="0" width="300"/><column_width id="1" width="0"/><column_width id="2" width="100"/><column_width id="3" width="4244"/><column_width id="4" width="0"/><expanded_item id="0" parent="0"/><expanded_item id="3" parent="0"/><expanded_item id="5" parent="0"/><expanded_item id="0" parent="1"/><expanded_item id="1" parent="1"/><expanded_item id="2" parent="1"/><expanded_item id="3" parent="1"/></tab_structure><tab_browse><table title="OrderDetails" custom_title="0" dock_id="1" table="4,12:mainOrderDetails"/><dock_state state="000000ff00000000fd00000001000000020000024800000207fc0100000001fb000000160064006f0063006b00420072006f00770073006500310100000000000002480000016200ffffff000002480000000000000004000000040000000800000008fc00000000"/><default_encoding codec=""/><browse_table_settings><table schema="main" name="Categories" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="73"/><column index="2" value="119"/><column index="3" value="300"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="Customers" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort><column index="0" mode="0"/></sort><column_widths><column index="1" value="76"/><column index="2" value="295"/><column index="3" value="191"/><column index="4" value="247"/><column index="5" value="300"/><column index="6" value="127"/><column index="7" value="111"/><column index="8" value="79"/><column index="9" value="95"/><column index="10" value="143"/><column index="11" value="143"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="Employees" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="76"/><column index="2" value="79"/><column index="3" value="71"/><column index="4" value="199"/><column index="5" value="96"/><column index="6" value="87"/><column index="7" value="87"/><column index="8" value="207"/><column index="9" value="71"/><column index="10" value="47"/><column index="11" value="71"/><column index="12" value="53"/><column index="13" value="119"/><column index="14" value="63"/><column index="15" value="67"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="OrderDetails" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort><column index="3" mode="1"/></sort><column_widths><column index="1" value="54"/><column index="2" value="66"/><column index="3" value="59"/><column index="4" value="57"/><column index="5" value="57"/><column index="6" value="73"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="Orders" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort><column index="1" mode="0"/></sort><column_widths><column index="1" value="53"/><column index="2" value="77"/><column index="3" value="77"/><column index="4" value="191"/><column index="5" value="191"/><column index="6" value="191"/><column index="7" value="65"/><column index="8" value="63"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="OrdersWithDateParts" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="53"/><column index="2" value="76"/><column index="3" value="76"/><column index="4" value="191"/><column index="6" value="110"/><column index="7" value="96"/><column index="8" value="191"/><column index="9" value="119"/><column index="10" value="129"/><column index="11" value="115"/><column index="12" value="191"/><column index="13" value="113"/><column index="14" value="123"/><column index="15" value="109"/><column index="16" value="64"/><column index="17" value="63"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="Products" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort><column index="2" mode="0"/></sort><column_widths><column index="1" value="65"/><column index="2" value="263"/><column index="3" value="68"/><column index="4" value="74"/><column index="5" value="167"/><column index="6" value="59"/><column index="7" value="81"/><column index="8" value="84"/><column index="9" value="84"/><column index="10" value="81"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="Shippers" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="64"/><column index="2" value="135"/><column index="3" value="119"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="Suppliers" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="67"/><column index="2" value="300"/><column index="3" value="223"/><column index="4" value="231"/><column index="5" value="247"/><column index="6" value="111"/><column index="7" value="71"/><column index="8" value="71"/><column index="9" value="95"/><column index="10" value="127"/><column index="11" value="127"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="sqlite_sequence" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="87"/><column index="2" value="47"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table></browse_table_settings></tab_browse><tab_sql><sql name="SQL 1">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: Sales per Category
+
+SELECT
+	c.CategoryID,
+	c.CategoryName,
+	Sum(od.SellAmount) AS TotalSales
+FROM
+	OrderDetails AS od
+LEFT OUTER JOIN
+	Products AS p
+ON
+	od.ProductID = p.ProductID
+INNER JOIN
+	Categories AS c
+ON
+	p.CategoryID = c.CategoryID
+GROUP BY
+	c.CategoryName
+ORDER BY
+	TotalSales DESC</sql><sql name="SQL 2">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: Adding column to OrderDetails
+
+ALTER TABLE
+	OrderDetails
+ADD COLUMN
+	SellAmount
+NUMERIC;
+
+UPDATE
+	OrderDetails
+SET
+	SellAmount = UnitPrice*Quantity</sql><sql name="SQL 3">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: How many customers/companies per country?
+
+SELECT
+	Country,
+	COUNT(*) AS NumberPerCountry
+FROM
+	Customers
+GROUP BY
+	Country
+ORDER BY
+	NumberPerCountry DESC</sql><sql name="SQL 4">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: Sales per Country and # of Customers/Companies
+
+SELECT
+	c.Country,
+	SUM(od.SellAmount) AS TotalSales,
+	SUM(od.Quantity) AS QuantityofOrdersPerCountry,
+	AVG(od.UnitPrice)
+FROM
+	OrderDetails AS od
+LEFT OUTER JOIN
+	Orders AS o
+ON
+	od.OrderID = o.OrderID
+INNER JOIN
+	Customers AS c
+ON
+	o.CustomerID = c.CustomerID
+GROUP BY
+	c.Country
+ORDER BY
+	TotalSales DESC</sql><sql name="SQL 5">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: Sales per Company, Top 10
+
+SELECT
+	c.CompanyName,
+	SUM(od.SellAmount) AS TotalSales,
+	Country
+FROM
+	OrderDetails AS od
+LEFT OUTER JOIN
+	Orders AS o
+ON
+	od.OrderID = o.OrderID
+INNER JOIN
+	Customers AS c
+ON
+	o.CustomerID = c.CustomerID
+GROUP BY
+	c.CompanyName
+ORDER BY
+	TotalSales DESC
+LIMIT
+	10</sql><sql name="SQL 6">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: Which employee contributed to the most sales?
+
+SELECT
+	e.EmployeeID,
+	e.FirstName||&quot; &quot;||e.LastName AS EmployeeName,
+	SUM(SellAmount) AS TotalSales
+FROM
+	OrderDetails AS od
+LEFT OUTER JOIN
+	ORDERS AS o
+ON
+	od.OrderID = o.OrderID
+INNER JOIN
+	Employees AS e
+ON
+	o.EmployeeID = e.EmployeeID
+GROUP BY
+	EmployeeName
+ORDER BY
+	TotalSales DESC</sql><sql name="SQL 7">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: Which product made the most money and had the most units sold?
+
+SELECT
+	p.ProductName,
+	sum(od.SellAmount) AS TotalSales,
+	sum(od.Quantity) AS TotalUnitsSold,
+	ROUND(AVG(od.UnitPrice),2) AS AvgUnitPrice
+FROM
+	OrderDetails AS od
+LEFT OUTER JOIN
+	Products AS p
+ON
+	od.ProductID = p.ProductID
+GROUP BY
+	p.ProductName
+ORDER BY
+	TotalSales DESC
+LIMIT
+	10</sql><sql name="SQL 8">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: How much does freight cost per shipper?
+
+SELECT
+	s.CompanyName,
+	sum(Freight) AS TotalFreightCosts
+FROM
+	Orders AS o
+LEFT OUTER JOIN
+	Shippers AS s
+ON
+	o.ShipperID = s.ShipperID
+GROUP BY
+	s.CompanyName
+ORDER BY
+	TotalFreightCosts DESC</sql><sql name="SQL 9">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: Total Freight Costs
+
+SELECT
+	sum(Freight) AS FreightCosts
+FROM
+	Orders</sql><sql name="SQL 10">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: Products in stock vs ReorderLevel
+
+SELECT
+	ProductName,
+	UnitsInStock,
+	ReorderLevel,
+	UnitsOnOrder
+FROM
+	Products</sql><sql name="SQL 11">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: How many products does each company supply?
+
+SELECT
+	s.CompanyName,
+	s.SupplierID,
+	COUNT(p.ProductID) AS NumberofProducts
+FROM
+	Products AS p
+LEFT OUTER JOIN
+	Suppliers AS s
+ON
+	p.SupplierID = s.SupplierID
+GROUP BY
+	s.CompanyName
+ORDER BY
+	NumberofProducts DESC</sql><sql name="SQL 12">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: What cities do most of the supplies come from?
+
+SELECT
+	s.City AS SupplyingCity,
+	sum(od.Quantity) AS NumberofProductsOrdered
+FROM
+	OrderDetails AS od
+LEFT OUTER JOIN
+	Products AS p
+ON
+	od.ProductID = p.ProductID
+INNER JOIN
+	Suppliers AS s
+ON
+	p.SupplierID = s.SupplierID
+GROUP BY
+	SupplyingCity
+ORDER BY
+	NumberofProductsOrdered DESC</sql><sql name="SQL 13">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: How many customers/companies per city?
+
+SELECT
+	City,
+	COUNT(*) AS NumberPerCity
+FROM
+	Customers
+GROUP BY
+	City
+ORDER BY
+	NumberPerCity DESC</sql><sql name="SQL 14">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: Sales per City and # of Customers/Companies
+
+SELECT
+	c.City,
+	SUM(od.SellAmount) AS TotalSales,
+	SUM(od.Quantity) AS QuantityofOrdersPerCity
+FROM
+	OrderDetails AS od
+LEFT OUTER JOIN
+	Orders AS o
+ON
+	od.OrderID = o.OrderID
+INNER JOIN
+	Customers AS c
+ON
+	o.CustomerID = c.CustomerID
+GROUP BY
+	c.City
+ORDER BY
+	TotalSales DESC</sql><sql name="SQL 15">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: Number of Orders by Year
+
+SELECT
+	o.OrderDate_Year,
+	SUM(od.Quantity) AS TotalOrders
+FROM
+	OrderDetails AS od
+LEFT OUTER JOIN
+	OrdersWithDateParts AS o
+ON
+	od.OrderID = o.OrderID
+GROUP BY
+	o.OrderDate_Year
+ORDER BY
+	o.OrderDate_Year</sql><sql name="SQL 16">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: Number of Orders by Month
+
+SELECT
+	o.OrderDate_Year,
+	o.OrderDate_Month,
+	SUM(od.Quantity) AS TotalOrders
+FROM
+	OrderDetails AS od
+LEFT OUTER JOIN
+	OrdersWithDateParts AS o
+ON
+	od.OrderID = o.OrderID
+GROUP BY
+	o.OrderDate_Year,
+	o.OrderDate_Month
+ORDER BY
+	o.OrderDate_Year,
+	o.OrderDate_Month</sql><sql name="SQL 17">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: New table with dates separated
+
+CREATE TABLE OrdersWithDateParts AS
+SELECT
+    OrderID,
+    CustomerID,
+    EmployeeID,
+    OrderDate,
+    strftime('%Y', OrderDate) AS OrderDate_Year,
+    strftime('%m', OrderDate) AS OrderDate_Month,
+    strftime('%d', OrderDate) AS OrderDate_Day,
+    RequiredDate,
+    strftime('%Y', RequiredDate) AS RequiredDate_Year,
+    strftime('%m', RequiredDate) AS RequiredDate_Month,
+    strftime('%d', RequiredDate) AS RequiredDate_Day,
+    ShippedDate,
+    strftime('%Y', ShippedDate) AS ShippedDate_Year,
+    strftime('%m', ShippedDate) AS ShippedDate_Month,
+    strftime('%d', ShippedDate) AS ShippedDate_Day,
+    ShipperID,
+    Freight
+FROM Orders;
+</sql><sql name="SQL 18">-- Created By: Eric Lemon
+-- Created On: 6/25/2025
+-- Description: Which product made the least money and had the least units sold?
+
+SELECT
+	p.ProductName,
+	sum(od.SellAmount) AS TotalSales,
+	sum(od.Quantity) AS TotalUnitsSold,
+	ROUND(AVG(od.UnitPrice),2) AS AvgUnitPrice
+FROM
+	OrderDetails AS od
+LEFT OUTER JOIN
+	Products AS p
+ON
+	od.ProductID = p.ProductID
+GROUP BY
+	p.ProductName
+ORDER BY
+	TotalSales ASC
+LIMIT
+	10</sql><current_tab id="3"/></tab_sql></sqlb_project>
